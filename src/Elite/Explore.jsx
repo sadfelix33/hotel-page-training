@@ -44,14 +44,17 @@ const Explore =()=>{
       <h2>Lounge</h2>
       <p>Breakfast,lunch,Dinner</p>
     </div>
+    
     <div className="cardss">
        <h2>Spa</h2>
       <p>Relax,decoration</p>
       </div>
+
     <div className="cardss"> 
       <h2>Fitness</h2>
       <p>Open 24/7</p>
       </div>
+
     <div className="cardss-1">
        <h2>Infinity pool</h2>
       <p>City sky vision</p>

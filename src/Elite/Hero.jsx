@@ -1,15 +1,19 @@
 import React from "react";
 import { MdAccountCircle } from "react-icons/md";
+import { HiMenu, HiX } from "react-icons/hi";
+import { useState } from "react";
 import "../index.css";
 
 const Hero = () => {
+const [setOpen, setIsOpen]=useState(false);
+
   return (
     <>
       {/* ===== Navbar ===== */}
       <nav className="Navbar">
         <h2 className="logo">Elite</h2>
 
-        <ul className="nav-links">
+        <ul className={`nav-links ${setOpen ? "open" : ""}`}>
           <li><a href="#home">Home</a></li>
           <li><a href="#about">Suites</a></li>
           <li><a href="#services">Dining</a></li>
@@ -21,6 +25,10 @@ const Hero = () => {
         </div>
 
         <MdAccountCircle size={30} color="black" className="icon-user"/>
+
+         <div className="menu-toggle" onClick={() => setIsOpen(!setOpen)}>
+                {setOpen ? <HiX size={25}/> : <HiMenu size={27} />}
+            </div>
       </nav>
  
       {/* ===== Hero Section ===== */}
@@ -60,13 +68,7 @@ const Hero = () => {
         </div>
         
       </section>
-   {/* <section>
-   <div>
-    <p className="sub-text">From modern deluxe apertment to a spacious <br></br> Executive Suites,every stay includes low price <br />
-     bedding ,high speed wifi and a stunning views.</p>
-   </div>
-
-   </section> */}
+   
    
 
     </>
